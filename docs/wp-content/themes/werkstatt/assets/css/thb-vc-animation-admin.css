@@ -1,0 +1,46 @@
+@charset "UTF-8";
+/**
+ * Werkstatt Row Animation — WPBakery Admin UI Styles
+ * Compact input fields for the Animation tab
+ */
+.vc_edit_form_elements .thb-anim-compact {
+  margin-bottom: 8px !important;
+}
+.vc_edit_form_elements .thb-anim-compact .wpb_vc_param_value_wrap label.vc_label,
+.vc_edit_form_elements .thb-anim-compact > label.vc_label {
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  margin-bottom: 3px !important;
+  display: block;
+  color: #555;
+  letter-spacing: 0.3px;
+}
+.vc_edit_form_elements .thb-anim-compact input[type=text].wpb_vc_param_value {
+  height: 30px !important;
+  min-height: 30px !important;
+  padding: 4px 8px !important;
+  font-size: 12px !important;
+  border-radius: 4px !important;
+  border: 1px solid #d5d9de !important;
+  box-shadow: none !important;
+  line-height: 1.4 !important;
+}
+.vc_edit_form_elements .thb-anim-compact input[type=text].wpb_vc_param_value:focus {
+  border-color: #2271b1 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 1px #2271b1 !important;
+}
+.vc_edit_form_elements .thb-anim-compact select.wpb_vc_param_value {
+  height: 30px !important;
+  min-height: 30px !important;
+  padding: 4px 6px !important;
+  font-size: 12px !important;
+  border-radius: 4px !important;
+  line-height: 1.4 !important;
+}
+.vc_edit_form_elements .thb-anim-compact .vc_description {
+  font-size: 10px !important;
+  margin-top: 3px !important;
+  color: #888 !important;
+  line-height: 1.3 !important;
+}
